@@ -1,0 +1,11 @@
+date,region,product,units,revenue
+2025-01-01,North,Widget A,12,240
+2025-01-02,South,Widget B,8,200
+2025-01-03,East,Widget A,15,300
+2025-01-04,West,Widget C,6,180
+2025-01-05,North,Widget B,10,250
+2025-01-06,South,Widget A,11,220
+2025-01-07,East,Widget C,9,270
+2025-01-08,West,Widget B,14,350
+2025-01-09,North,Widget C,7,210
+2025-01-10,South,Widget B,13,325
